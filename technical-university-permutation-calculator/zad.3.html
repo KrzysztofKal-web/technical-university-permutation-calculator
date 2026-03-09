@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="pl">
+    <head><meta  charset="utf-8">	
+        <title>Zad.3</title>
+        <!-- mozliwosc korzystania strony na telefonie (porawne wyswieltanie)-->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" type="image/jpeg"  href="ikonka.jpg">
+        <link rel="stylesheet" href="zad.3.css">
+    </head>
+     <body>
+          <div class="flex2">
+           <div><h1>Kalkulator permutacji</h1>
+           <button id="Menu" onclick="Menu()">Menu</button></div>
+           <div id="Menu1" class="flex1" style="display: none">
+           <p class="p1">MENU:</p>
+<button id="PostacTabelerycznaIloczynButton" onclick="PostacTabelerycznaIloczynButton()">Postać tabeleryczna(iloczyn)</button>
+<button id="PostacTabelerycznaOdwrotnoscButton" onclick="PostacTabelerycznaOdwrotnoscButton()">Odwrotność permutacji</button>
+<button id="PostacTabelerycznaPotegaButton" onclick="PostacTabelerycznaPotegaButton()">Postać tabeleryczna(potęga)</button>
+<button id="PostacCyklicznaButton" onclick="PostacCyklicznaButton()">Postać cykliczna</button>
+<button id="InstrukcjaButton" onclick="InstrukcjaButton()">Instrukcja</button>
+<button id="LocalStorageButton" onclick="LocalStorageButton()">Local Storage</button>
+          
+           </div>
+           </div>
+           <div id="PostacTabelerycznaIloczyn" style="display: none">
+            <h2>Postać tabeleryczna</h2>
+            <div class="flex1">
+             <div class="columna3">
+              <div class="columna1"><p>(</p></div>
+              
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">1</p></div>
+              <div><input type="text" id="1"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">2</p></div>
+              <div><input type="text" id="2"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">3</p></div>
+              <div><input type="text" id="3"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">4</p></div>
+              <div><input type="text" id="4"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">5</p></div>
+              <div><input type="text" id="5"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">6</p></div>
+              <div><input type="text" id="6"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">7</p></div>
+              <div><input type="text" id="7"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">8</p></div>
+              <div><input type="text" id="8"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">9</p></div>
+              <div><input type="text" id="9"></div>
+              </div>
+              
+              <div class="columna1"><p>)</p></div>
+              <div class="columna1"><p>*</p></div>
+              </div>
+              <div class="columna3">
+              <div class="columna1"><p>(</p></div>
+              
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">1</p></div>
+              <div><input type="text" id="10"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">2</p></div>
+              <div><input type="text" id="11"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">3</p></div>
+              <div><input type="text" id="12"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">4</p></div>
+              <div><input type="text" id="13"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">5</p></div>
+              <div><input type="text" id="14"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">6</p></div>
+              <div><input type="text" id="15"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">7</p></div>
+              <div><input type="text" id="16"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">8</p></div>
+              <div><input type="text" id="17"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">9</p></div>
+              <div><input type="text" id="18"></div>
+              </div>
+              
+              <div class="columna1"><p>)</p></div>
+              <div class="columna1"><p>=</p></div>
+              </div>
+              <div class="columna3">
+              <div class="columna1"><p>(</p></div>
+
+              
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">1</p></div>
+              <div><p class="p1" id="30">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">2</p></div>
+              <div><p class="p1" id="31">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">3</p></div>
+              <div><p class="p1" id="32">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">4</p></div>
+              <div><p class="p1" id="33">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">5</p></div>
+              <div><p class="p1" id="34">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">6</p></div>
+              <div><p class="p1" id="35">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">7</p></div>
+              <div><p class="p1" id="36">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">8</p></div>
+              <div><p class="p1" id="37">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">9</p></div>
+              <div><p class="p1" id="38">0</p></div>
+              </div>
+              
+              <div class="columna1"><p>)</p></div>
+</div></div>
+             <div><p class="p1">rząd permutacji: </p><p class="p1" id="rzad1"></p></div>
+             <div class="columna3">
+                                                       <span><button id="button1" onclick="button1()">Oblicz</button></span>
+                          <p class="p1" id="w1" style="display: none">Ma byc wszedzie liczba!</p>
+                          <p class="p1" id="w2" style="display: none">Ma byc wszedzie liczba od 1-9!</p>
+                          <p class="p1" id="w3" style="display: none">Nie może być taka sama liczba w permutacji!</p>
+                          <button id="wklej1" onclick="wklej1()">Wklej do 1 permutacji</button>
+                          <button id="wklej2" onclick="wklej2()">Wklej do 2 permutacji</button>
+                          
+                          </div>
+</div> <div id="PostacTabelerycznaOdwrotnosc" style="display: none">
+              <div class="columna3">
+             
+              <div class="columna1"><p>(</p></div>
+
+              
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">1</p></div>
+              <div><p class="p1" id="39">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">2</p></div>
+              <div><p class="p1" id="40">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">3</p></div>
+              <div><p class="p1" id="41">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">4</p></div>
+              <div><p class="p1" id="42">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">5</p></div>
+              <div><p class="p1" id="43">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">6</p></div>
+              <div><p class="p1" id="44">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">7</p></div>
+              <div><p class="p1" id="45">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">8</p></div>
+              <div><p class="p1" id="46">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">9</p></div>
+              <div><p class="p1" id="47">0</p></div>
+              </div>
+              
+              <div class="columna1"><p>)</p></div>
+</div>
+<!--                          p1,p2-nie ma czegos takiego(walidator mowi ze nie uzywaj)!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-->
+                           <div class="columna1"><div><p class="p1">Odwrotność permutacji</p></div></div>
+                          <div><p class="p1">rząd permutacji: </p><p class="p1" id="rzad2"></p></div>
+              </div>
+           <div id="PostacTabelerycznaPotega" style="display: none">
+             <div class="flex1">
+              <div class="columna3">
+              <div class="columna1"><p>(</p></div>
+              
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">1</p></div>
+              <div><input type="text" id="19"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">2</p></div>
+              <div><input type="text" id="20"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">3</p></div>
+              <div><input type="text" id="21"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">4</p></div>
+              <div><input type="text" id="22"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">5</p></div>
+              <div><input type="text" id="23"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">6</p></div>
+              <div><input type="text" id="24"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">7</p></div>
+              <div><input type="text" id="25"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">8</p></div>
+              <div><input type="text" id="26"></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">9</p></div>
+              <div><input type="text" id="27"></div>
+              </div>
+              
+                  <div class="columna1"><p>)</p></div>
+                  <div class="columna1"><p>=</p></div>
+                                </div>
+              <div class="columna3">
+                  <div class="columna1"><p>(</p></div>
+                                <div class="columna1 div_padding_top">
+              <div><p class="p1">1</p></div>
+              <div><p class="p1" id="48">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">2</p></div>
+              <div><p class="p1" id="49">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">3</p></div>
+              <div><p class="p1" id="50">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">4</p></div>
+              <div><p class="p1" id="51">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">5</p></div>
+              <div><p class="p1" id="52">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">6</p></div>
+              <div><p class="p1" id="53">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">7</p></div>
+              <div><p class="p1" id="54">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">8</p></div>
+              <div><p class="p1" id="55">0</p></div>
+              </div>
+              <div class="columna1 div_padding_top">
+              <div><p class="p1">9</p></div>
+              <div><p class="p1" id="56">0</p></div>
+
+              </div>
+                                <div class="columna1"><p>)</p></div>
+
+              
+              </div></div>
+                                         <div class="columna3">
+                                          <span><button id="button2" onclick="button2()">Potęga permutacji</button></span>
+                                          <div><p class="p1">wpisz jaka potęga</p><input type="text" id="jakaPotega"></div>
+                                                                    <p class="p1" id="w4" style="display: none">Ma byc wszedzie liczba!</p>
+                          <p class="p1" id="w5" style="display: none">Ma byc wszedzie liczba od 1-9!</p>
+                          <p class="p1" id="w6" style="display: none">Nie może być taka sama liczba w permutacji!</p>
+                                                                   <p class="p1" id="w7" style="display: none">Nie może być mniejsza liczba niż 1!</p>
+                                                                   <button id="wklej3" onclick="wklej3()">Wklej permutacje</button></div>
+                                          <div class="columna3">
+             <div><p class="p1">rząd permutacji: </p><p class="p1" id="rzad3"></p></div>
+         </div>
+                                          
+                 </div>
+                 
+                 
+                 
+                 
+                 <div id="PostacCykliczna" style="display: none">
+                 
+<h2>Postać cykliczna</h2>
+            <div class="poziomo">
+             <div class="columna3">
+              
+              <div class="columna1 div_padding_top2">
+              <div><p class="p1" id="postaccykliczna1">()</p></div>
+              </div>
+              </div>
+              <div class="columna3">
+              <div class="columna1"><p class="p2">*</p></div>
+              </div>
+              <div class="columna3">
+              <div class="columna1 div_padding_top2">
+              <div><p class="p1" id="postaccykliczna2">()</p></div>
+              </div>
+                            </div>
+              <div class="columna3">
+
+              
+              <div class="columna1"><p class="p2">=</p></div>
+
+              
+              <div class="columna1 div_padding_top2">
+              <div><p class="p1" id="postaccykliczna3">(0)</p></div>
+              </div>
+              
+              
+</div>
+                          <div><p class="p1">rząd permutacji: </p><p class="p1" id="rzad11"></p></div>
+              <div class="columna3">
+              
+              <div class="columna1 div_padding_top2">
+              <div><p class="p1" id="postaccykliczna4">(0)</p></div>
+              </div>
+              
+              
+</div>
+             <div><p class="p1">Odwrotność cykli <br></p></div>
+             <div><p class="p1">rząd permutacji: </p><p class="p1" id="rzad22"></p></div>
+
+              
+
+              <div class="columna3">
+              
+              <div class="columna1 div_padding_top2">
+              <div><p class="p1"  id="postaccykliczna5">()</p></div>
+              </div>
+              
+                  <div class="columna1"><p class="p2">=</p></div>
+                                <div class="columna1 div_padding_top2">
+              <div><p class="p1"  id="postaccykliczna6">(0)</p></div>
+              </div>
+              
+
+
+              
+              </div>
+                                       <div><p class="p1">Potęga cyklu</p></div>
+         <div class="columna3">
+             <div><p class="p1">rząd permutacji: </p><p class="p1" id="rzad33"></p></div>
+         </div>
+                             </div></div>
+                 
+                 <div id="Instrukcja" style="display: none">
+                 
+                 <p class="p1"><br>Instrukcja:
+                 <br>-w postaci cyklicznej podajemy cykl permutacji do policzenia
+                                  <br>-w postaci tabelerycznej podajemy permutacje do policzenia
+                                  </p></div>
+                                  <div id="LocalStorage">
+                 
+  <fieldset class="fieldset2">
+      <legend>Local Storage(dół permutacji)</legend>
+      <div id="IsOutput"></div>
+  </fieldset>
+  <fieldset class="poziomo2">
+  <button id="button5" onclick="button5()">Wpisz, który element z listy i kopiuj</button>
+  <div class="columna3">
+  <input id="jakiElement" type="text" placeholder="Enter Value...">
+<button id="button6" onclick="button6()">Odśwież</button>
+ <button id="button7" onclick="button7()">Wyczyść Local Storage</button>
+  </div>
+  </fieldset>
+                </div>
+                 
+
+   <script>
+       //zmienne globalne
+var tablicaPermutacji1=[]
+var tablicaPermutacji2=[]
+var tablicaPermutacjiMnozenie=[]
+var tablicaPermutacjiOdwrotnosc=[]
+var czyLiczycDalej=0
+
+var tablicaPermutacji3=[]
+var tablicaPermutacji4=[]
+var tablicaPermutacjiMnozenie2=[]
+function button1(){
+console.log("button1")
+    document.getElementById("w1").style.display='none';
+    document.getElementById("w2").style.display='none';
+        document.getElementById("w3").style.display='none';
+    for(i=1;i<19;i++){
+        j=String(i)
+        var textInput = document.getElementById(j);
+        var b=Number(textInput.value)
+        if(isNaN(b)){
+            document.getElementById("w1").style.display='inline';//zmiana na inline!!!!!!!!!!!!!!
+//        console.log("ma byc liczba")
+            czyLiczycDalej=1
+            break;
+    }
+    else if(b<1||b>9){
+                    document.getElementById("w2").style.display='inline';
+//        console.log("ma byc liczba od 1-9")
+        czyLiczycDalej=1
+        break;
+    }
+    else{
+        if(i>9){
+                    tablicaPermutacji2.push(b)
+        }
+        else{
+                    tablicaPermutacji1.push(b)
+        }
+//        console.log(b)
+        if(i==18){
+            console.log(tablicaPermutacji1)
+            console.log(tablicaPermutacji2)
+        }
+        
+    }
+    }
+if(czyLiczycDalej==0){
+var takiSam=0    
+for(j of tablicaPermutacji1){
+    console.log(j)
+    for(k of tablicaPermutacji1){
+        if(j==k){
+            takiSam++
+        }
+    }
+    if(takiSam>1){
+        document.getElementById("w3").style.display='inline';
+//    console.log("Nie może być taka sam liczba w permutacji!")
+        czyLiczycDalej=1
+    break;
+        }
+    takiSam=0
+}
+for(j of tablicaPermutacji2){
+    console.log(j)
+    for(k of tablicaPermutacji2){
+        if(j==k){
+            takiSam++
+        }
+    }
+    if(takiSam>1){
+        document.getElementById("w3").style.display='inline';
+//    console.log("Nie może być taka sam liczba w permutacji!")
+        czyLiczycDalej=1
+    break;
+        }
+    takiSam=0
+}
+    }
+    if(czyLiczycDalej==0){
+        for(i=0;i<9;i++){
+        tablicaPermutacjiMnozenie.push(tablicaPermutacji1[tablicaPermutacji2[i]-1])
+        }
+        for(i=0;i<9;i++){
+        tablicaPermutacjiOdwrotnosc.push(tablicaPermutacji2[tablicaPermutacji1[i]-1])
+        }
+        console.log(tablicaPermutacjiMnozenie)
+        console.log(tablicaPermutacjiOdwrotnosc)
+        for(i=30;i<39;i++){
+        
+            var d=String(i)
+            a=document.getElementById(d);//branie inputa!!!!!!!!!!!!!!!!
+//    console.log("to jest a:"+a.innerHTML)
+    a.innerHTML=tablicaPermutacjiMnozenie[i-30]//zmiana inputa!!!!!!!!!!!
+//    console.log("to jest a:"+a.innerHTML)
+        }
+        for(i=39;i<48;i++){
+        
+            var d1=String(i)
+            a=document.getElementById(d1);
+//    console.log("to jest a:"+a.innerHTML)
+    a.innerHTML=tablicaPermutacjiOdwrotnosc[i-39]
+//    console.log("to jest a:"+a.innerHTML)
+        }
+    }
+    
+     if(czyLiczycDalej==0){
+         DodanieLocalStorage("Wczytana permutacja:",tablicaPermutacji1)
+         DodanieLocalStorage("Wczytana permutacja:",tablicaPermutacji2)
+         DodanieLocalStorage("Wynik permutacji z mnożenia:",tablicaPermutacjiMnozenie)
+         DodanieLocalStorage("Wynik odwrotnej permutacji:",tablicaPermutacjiOdwrotnosc)
+         var cykle1=KonwertowanieNaCykl(tablicaPermutacji1)
+         var cykle2=KonwertowanieNaCykl(tablicaPermutacji2)
+         var cykle3=KonwertowanieNaCykl(tablicaPermutacjiMnozenie)
+         var cykle4=KonwertowanieNaCykl(tablicaPermutacjiOdwrotnosc)
+            a=document.getElementById("rzad1");
+    a.innerHTML=LiczenieRzedu(cykle3)
+                     a=document.getElementById("rzad2");
+    a.innerHTML=LiczenieRzedu(cykle4)
+                     a=document.getElementById("rzad11");
+    a.innerHTML=LiczenieRzedu(cykle3)
+                     a=document.getElementById("rzad22");
+    a.innerHTML=LiczenieRzedu(cykle4)
+         a=document.getElementById("postaccykliczna1");
+         a.innerHTML=cykle1
+                  a=document.getElementById("postaccykliczna2");
+         a.innerHTML=cykle2
+                  a=document.getElementById("postaccykliczna3");
+         a.innerHTML=cykle3
+                  a=document.getElementById("postaccykliczna4");
+         a.innerHTML=cykle4
+        }
+         
+     
+    if(czyLiczycDalej==1){
+        czyLiczycDalej=0
+    }
+ tablicaPermutacji1=[]
+ tablicaPermutacji2=[] 
+ tablicaPermutacjiMnozenie=[] 
+ tablicaPermutacjiOdwrotnosc=[] 
+
+       }
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       function button2(){
+console.log("button2")
+           
+           
+           document.getElementById("w4").style.display='none';
+    document.getElementById("w5").style.display='none';
+        document.getElementById("w6").style.display='none';
+                   document.getElementById("w7").style.display='none';
+    for(i=19;i<28;i++){
+        j=String(i)
+        var textInput = document.getElementById(j);
+        var b=Number(textInput.value)//!!!!!!!!!!!!!!!!
+        if(isNaN(b)){
+            document.getElementById("w4").style.display='inline';
+//        console.log("ma byc liczba")
+            czyLiczycDalej=1
+            break;
+    }
+    else if(b<1||b>9){
+                    document.getElementById("w5").style.display='inline';
+//        console.log("ma byc liczba od 1-9")
+        czyLiczycDalej=1
+        break;
+    }
+    else{
+                    tablicaPermutacji3.push(b)
+//        console.log(b)
+        if(i==27){
+            console.log(tablicaPermutacji3)
+        }
+        
+    }
+    }
+if(czyLiczycDalej==0){
+var takiSam=0    
+for(j of tablicaPermutacji3){
+    console.log(j)
+    for(k of tablicaPermutacji3){
+        if(j==k){
+            takiSam++
+        }
+    }
+    if(takiSam>1){
+        document.getElementById("w6").style.display='inline';
+//    console.log("Nie może być taka sam liczba w permutacji!")
+        czyLiczycDalej=1
+    break;
+        }
+    takiSam=0
+}
+    }
+           if(czyLiczycDalej==0){
+           var textInput1 = document.getElementById("jakaPotega");
+        var jakaPotega=Number(textInput1.value)
+                if(isNaN(jakaPotega)){
+            document.getElementById("w4").style.display='inline';
+//        console.log("ma byc liczba")
+            czyLiczycDalej=1
+    }
+    else if(jakaPotega==1){
+        for(i=48;i<57;i++){
+        
+            var d1=String(i)
+            a=document.getElementById(d1);
+//    console.log("to jest a:"+a.innerHTML)
+    a.innerHTML=tablicaPermutacji3[i-48]//!!!!!!!!!!!!!!!!!!!!!!
+//    console.log("to jest a:"+a.innerHTML)
+        }
+           }
+           else if(jakaPotega<1){
+               document.getElementById("w7").style.display='inline';
+               czyLiczycDalej=1
+           }
+           else{
+        if(czyLiczycDalej==0){
+            tablicaPermutacji4=tablicaPermutacji3
+            for(j=1;j<jakaPotega;j++){
+                console.log("cos")
+        for(i=0;i<9;i++){
+        tablicaPermutacjiMnozenie2.push(tablicaPermutacji4[tablicaPermutacji3[i]-1])
+        }
+        console.log(tablicaPermutacjiMnozenie2)
+        for(i=48;i<57;i++){
+        
+            var d1=String(i)
+            a=document.getElementById(d1);
+//    console.log("to jest a:"+a.innerHTML)
+    a.innerHTML=tablicaPermutacjiMnozenie2[i-48]
+//    console.log("to jest a:"+a.innerHTML)
+        }
+            tablicaPermutacji4=tablicaPermutacjiMnozenie2
+            tablicaPermutacjiMnozenie2=[]
+    }}
+           }}
+    
+         if(czyLiczycDalej==0){
+             if(jakaPotega==1){
+                 DodanieLocalStorage("Wczytana permutacja:",tablicaPermutacji3)
+         DodanieLocalStorage("Wynik permutacji z potęgi:",tablicaPermutacji3)
+                 var cykle1=KonwertowanieNaCykl(tablicaPermutacji3)
+         var cykle2=KonwertowanieNaCykl(tablicaPermutacji3)
+            a=document.getElementById("rzad3");
+    a.innerHTML=LiczenieRzedu(cykle2)
+                             a=document.getElementById("rzad33");
+    a.innerHTML=LiczenieRzedu(cykle2)
+                             a=document.getElementById("postaccykliczna5");
+    a.innerHTML=cykle1
+                             a=document.getElementById("postaccykliczna6");
+    a.innerHTML=cykle2
+             }else{
+                          DodanieLocalStorage("Wczytana permutacja:",tablicaPermutacji3)
+         DodanieLocalStorage("Wynik permutacji z potęgi:",tablicaPermutacji4)
+                              var cykle1=KonwertowanieNaCykl(tablicaPermutacji3)
+         var cykle2=KonwertowanieNaCykl(tablicaPermutacji4)
+            a=document.getElementById("rzad3");
+    a.innerHTML=LiczenieRzedu(cykle2)
+                             a=document.getElementById("rzad33");
+    a.innerHTML=LiczenieRzedu(cykle2)
+                                              a=document.getElementById("postaccykliczna5");
+    a.innerHTML=cykle1
+                             a=document.getElementById("postaccykliczna6");
+    a.innerHTML=cykle2
+             }
+
+     }
+   
+    if(czyLiczycDalej==1){
+        czyLiczycDalej=0
+    }
+ tablicaPermutacji3=[]
+tablicaPermutacjiMnozenie2=[]
+}
+       function button3(){
+console.log("button3")
+//           charAt()
+}
+              function button4(){
+console.log("button4")
+                  
+}
+       
+              var nwddd=0;
+       function nwd(a,b){
+           
+        if(b==0){
+            nwddd=a;
+            return a;}
+          nwd(b,a%b)
+        
+           
+       }
+       function LiczenieRzedu(cykle){
+           if(cykle==""){
+               return 0
+           }
+           var rzedyCykli=[]
+           var rzadCykla=0
+           var k=0
+           var nww2=1
+           var nww1=1
+           var rzadPermutacji=0
+           for(i=0;i<cykle.length;i++){
+               if(cykle.charAt(i)=="("||cykle.charAt(i)==")"){
+                   if(rzadCykla>0){
+                       rzedyCykli[k]=rzadCykla
+                       k++
+                   }
+                   rzadCykla=0
+               }
+               else{
+                   rzadCykla++
+                   
+               }
+               console.log(rzedyCykli)
+               
+               
+               
+               
+               
+
+           }
+           takisam2=0
+           for(i=0;i<rzedyCykli.length;i++){
+               for(j=0;j<rzedyCykli.length;j++){
+                   if(rzedyCykli[i]==rzedyCykli[j]){
+                       takisam2++
+                       if(takisam2>1){
+                         rzedyCykli.splice(j, 1);
+                           takisam2--
+                       }
+                   }
+               }
+               takisam2=0
+           }
+            if(rzedyCykli.length==1){
+                   rzadPermutacji=rzedyCykli[0]
+               }else if(rzedyCykli.length==2){
+                   for(i=0;i<rzedyCykli.length;i++){
+                       nww1=nww1*rzedyCykli[i]
+                    nww2=nwd(nww2,rzedyCykli[i])
+                   nww2=nwddd
+                   }
+
+                   rzadPermutacji=nww1/nww2
+                   
+                
+               }else{
+                   //jest tylko jedna sytuacja 3 rzedow nwd(2,3,4) dla permutacji o 9 liczbach, a to 12
+                   rzadPermutacji=12
+               }
+           console.log("rzadPermutacji:"+rzadPermutacji)
+           return rzadPermutacji;
+       }
+       
+              function KonwertowanieNaCykl(tablica){
+           var zmienna1=0
+           var zmienna2=0
+           var calyCykl="("
+           var pierwszyElement=0
+           var tab=[1,2,3,4,5,6,7,8,9]
+                  for(i of tab){
+                      if(tab[i-1]!=undefined){
+                      if(tablica[i-1]==i){
+                           delete tab[i-1]
+                      }else{
+                      calyCykl=calyCykl+i
+                          delete tab[i-1]
+                          calyCykl=calyCykl+tablica[i-1]
+                          pierwszyElement=i
+                          zmienna1=i
+                          zmienna2=tablica[zmienna1-1]
+                          delete tab[zmienna2-1]
+                          if(zmienna2==pierwszyElement){
+                              calyCykl=calyCykl+")"
+                          }
+                          else{
+                              
+                              do{
+                              zmienna1=zmienna2
+                              zmienna2=tablica[zmienna1-1]
+                                  delete tab[zmienna2-1]
+                                  if(zmienna2!=pierwszyElement){
+                                      calyCykl=calyCykl+zmienna2
+                                  }
+                              }while(zmienna2!=pierwszyElement)
+                                  
+                              calyCykl=calyCykl+")("
+                              
+                          }}
+                         
+
+                      }
+                       
+
+                  }
+                      calyCykl=calyCykl.substr(0,calyCykl.length-1)
+
+                  console.log(calyCykl)
+                  return calyCykl
+       }
+       
+       
+       
+       
+       
+       
+       var key=1;
+       
+
+       //dodanie do local storage
+function DodanieLocalStorage(value,tablica){
+        //dodanie do listy
+        key=localStorage.length+1
+           for(i=0;i<9;i++){
+               value=value+String(tablica[i])
+               console.log("to jest value:"+value)
+           }
+//     console.log(key)
+//     console.log(value)
+     
+     if(key && value){
+         localStorage.setItem(key,value);//dodawanie danych
+         
+     }
+//     console.log(key)
+
+       }
+                  //wypisanie local storage
+    for(let i=1; i<localStorage.length+1;i++){
+         const value=localStorage.getItem(i);
+         
+         IsOutput.innerHTML+=`${i}: ${value}<br />`;
+     }
+       
+       
+       var SkopiowanaPermutacja1=[]
+       var c=0
+                     function button5(){
+console.log("button5")
+                         var SkopiowanaPermutacja=[]
+    var textInput = document.getElementById("jakiElement");
+        var b=textInput.value
+    const tekst=localStorage.getItem(b);
+    console.log("to jest item:"+tekst)
+                         for(i=0;i<tekst.length;i++){
+                             if(tekst.charAt(i)==":"){
+                                 var SkopiowanaPermutacja=[]
+                                 for(j=i+1;j<tekst.length;j++){
+                                     SkopiowanaPermutacja.push(tekst.charAt(j))
+                                 }
+                             }
+                         }
+                         console.log(SkopiowanaPermutacja)
+                         SkopiowanaPermutacja1=SkopiowanaPermutacja
+
+}
+       
+       
+                            function button6(){
+                                        location.reload();
+                                }
+       
+                                   function button7(){
+                                        localStorage.clear()
+                                }
+       function wklej1(){
+//           SkopiowanaPermutacja
+            for(i=1;i<10;i++){
+        
+            var d1=String(i)
+            a=document.getElementById(d1);
+//    console.log("to jest a:"+a.innerHTML)
+    a.value=SkopiowanaPermutacja1[i-1]
+//    console.log("to jest a:"+a.innerHTML)
+        }
+       }
+       function wklej2(){
+            for(i=10;i<19;i++){
+        
+            var d1=String(i)
+            a=document.getElementById(d1);
+//    console.log("to jest a:"+a.innerHTML)
+    a.value=SkopiowanaPermutacja1[i-10]
+//    console.log("to jest a:"+a.innerHTML)
+        }
+       }
+       
+       function wklej3(){
+            for(i=19;i<28;i++){
+        
+            var d1=String(i)
+            a=document.getElementById(d1);
+//    console.log("to jest a:"+a.innerHTML)
+    a.value=SkopiowanaPermutacja1[i-19]
+//    console.log("to jest a:"+a.innerHTML)
+        }
+       }
+       //chowa niepotrzebne rzeczy
+       function displayNone(){
+           document.getElementById("Menu1").style.display='none';
+           document.getElementById("PostacTabelerycznaIloczyn").style.display='none';
+           document.getElementById("PostacTabelerycznaPotega").style.display='none';
+           document.getElementById("PostacCykliczna").style.display='none';
+           document.getElementById("Instrukcja").style.display='none';
+           document.getElementById("LocalStorage").style.display='none';
+           document.getElementById("PostacTabelerycznaOdwrotnosc").style.display='none';
+       }
+       function PostacTabelerycznaPotegaButton(){
+           displayNone()
+           console.log("1")
+           document.getElementById("PostacTabelerycznaPotega").style.display='block';
+       }
+              function PostacTabelerycznaIloczynButton(){
+                  displayNone()
+           console.log("1")
+           document.getElementById("PostacTabelerycznaIloczyn").style.display='block';
+        
+       }
+       function PostacCyklicznaButton(){
+           displayNone()
+           console.log("2")
+           
+           document.getElementById("PostacCykliczna").style.display='block';
+
+       }
+       
+       function InstrukcjaButton(){
+           displayNone()
+           console.log("3")
+                               
+           document.getElementById("Instrukcja").style.display='block';
+       }
+       
+       function LocalStorageButton(){
+           displayNone()
+           console.log("4")
+                                           
+           document.getElementById("LocalStorage").style.display='block'
+       }
+       function Menu(){
+           displayNone()
+           document.getElementById("Menu1").style.display='block';
+           
+       }
+       function PostacTabelerycznaOdwrotnoscButton(){
+           displayNone()
+           document.getElementById("PostacTabelerycznaOdwrotnosc").style.display='block';
+       }
+         </script>
+    </body>
+</html>
